@@ -11,54 +11,54 @@ window.PROJECTS = [
   {
     id: "p1",
     title: "Project 01",
-    category: "Brand Identity",
+    category: "Illustrator Design",
     app: "Illustrator",
     year: 2026,
     size: "wide",
     thumb: "assets/projects/portfolio-01.jpg",
     gallery: ["assets/projects/portfolio-01.jpg"],
-    description: "Short description of your first project.",
-    process: "How you created this design.",
+    description: "Short description of your first Illustrator project.",
+    process: "How you created this design in Illustrator.",
     tools: ["Illustrator"]
   },
   {
     id: "p2",
     title: "Project 02",
-    category: "Poster Design",
-    app: "Photoshop",
+    category: "Illustrator Design",
+    app: "Illustrator",
     year: 2026,
     size: "tall",
     thumb: "assets/projects/portfolio-02.jpg",
     gallery: ["assets/projects/portfolio-02.jpg"],
-    description: "Short description of your second project.",
-    process: "How you created this design.",
-    tools: ["Photoshop"]
+    description: "Short description of your second Illustrator project.",
+    process: "How you created this design in Illustrator.",
+    tools: ["Illustrator"]
   },
   {
     id: "p3",
     title: "Project 03",
-    category: "Social Media Design",
-    app: "Canva",
+    category: "Illustrator Design",
+    app: "Illustrator",
     year: 2026,
     size: "square",
     thumb: "assets/projects/portfolio-03.jpg",
     gallery: ["assets/projects/portfolio-03.jpg"],
-    description: "Short description of your third project.",
-    process: "How you created this design.",
-    tools: ["Canva"]
+    description: "Short description of your third Illustrator project.",
+    process: "How you created this design in Illustrator.",
+    tools: ["Illustrator"]
   },
   {
     id: "p4",
     title: "Project 05",
-    category: "Editorial Design",
-    app: "InDesign",
+    category: "Illustrator Design",
+    app: "Illustrator",
     year: 2026,
     size: "wide",
     thumb: "assets/projects/portfolio-05.jpg",
     gallery: ["assets/projects/portfolio-05.jpg"],
-    description: "Short description of your fourth project.",
-    process: "How you created this design.",
-    tools: ["InDesign"]
+    description: "Short description of your fourth Illustrator project.",
+    process: "How you created this design in Illustrator.",
+    tools: ["Illustrator"]
   }
 ];
 
